@@ -1,0 +1,82 @@
+{
+  "disclosure": "透明揭露：本頁目前收錄之免費 AI 工具連結皆為官方原始網址（非分潤／聯盟連結），僅整理《60秒AI研究室》實際於影片中示範之工具。未來若部分工具改採聯盟推薦連結，本站將清楚標示「聯盟／贊助」並加上 rel=\"sponsored\"，絕不影響工具教學與實測標準；各工具免費額度與方案內容一律以官方最新公告為準。",
+  "tools": [
+    {
+      "id": "notebooklm",
+      "name": "NotebookLM",
+      "maker": "Google",
+      "category": "長文件閱讀與語音摘要",
+      "free_tier": "一般 Google 帳號免費開用（筆記本與來源上限依官方公告為準）",
+      "best_for": "上傳長 PDF、報告與逐字稿，強制每句附原文引用編號方便核對，並可一鍵轉雙人語音摘要",
+      "episodes": [
+        "EP.01",
+        "EP.05"
+      ],
+      "url": "https://notebooklm.google.com/",
+      "affiliate_url": null,
+      "is_affiliate": false
+    },
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "maker": "OpenAI",
+      "category": "通用對話、寫作與角色對練",
+      "free_tier": "免費帳號即可使用文字對話、改稿與模擬面試（進階模型額度依官方公告為準）",
+      "best_for": "潤飾語氣、5 欄工作信、魔鬼面試官與 HR 談薪高壓對練、反問精準提問法",
+      "episodes": [
+        "EP.02",
+        "EP.03",
+        "EP.04",
+        "EP.05"
+      ],
+      "url": "https://chatgpt.com/",
+      "affiliate_url": null,
+      "is_affiliate": false
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "maker": "Google",
+      "category": "即時資訊搜尋與 Google 生態整合",
+      "free_tier": "一般 Google 帳號免費使用（模型規格與每日額度依官方公告為準）",
+      "best_for": "查詢最新公開資訊、串聯 Gmail／Docs／YouTube 工作流，以及多工具接力整理資料",
+      "episodes": [
+        "EP.02",
+        "EP.03",
+        "EP.04",
+        "EP.05"
+      ],
+      "url": "https://gemini.google.com/",
+      "affiliate_url": null,
+      "is_affiliate": false
+    },
+    {
+      "id": "gamma",
+      "name": "Gamma",
+      "maker": "Gamma",
+      "category": "AI 簡報自動排版",
+      "free_tier": "註冊即附免費體驗點數可生成與匯出簡報（點數與功能以官方最新方案為準）",
+      "best_for": "承接 EP.04 生成的 6 頁商業簡報大綱，直接自動套版並產出乾淨簡報版面",
+      "episodes": [
+        "EP.04"
+      ],
+      "url": "https://gamma.app/",
+      "affiliate_url": null,
+      "is_affiliate": false
+    },
+    {
+      "id": "canva",
+      "name": "Canva",
+      "maker": "Canva",
+      "category": "簡報視覺微調與多媒體設計",
+      "free_tier": "免費版提供大量範本與基礎排版功能（進階 Pro 素材依官方方案計費）",
+      "best_for": "微調 AI 生成的商業簡報中文版型，以及處理短影音與靜態視覺設計素材",
+      "episodes": [
+        "EP.04"
+      ],
+      "url": "https://www.canva.com/",
+      "affiliate_url": null,
+      "is_affiliate": false
+    }
+  ]
+}

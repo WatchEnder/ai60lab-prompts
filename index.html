@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>60秒AI研究室 — 免費 AI 指令庫（隨影片同步更新）</title>
+  <meta name="description" content="免登入・免費領取 60秒AI研究室（@ai60labtw）每集完整 AI 指令庫、免費 AI 工具清單與主題播放清單，影片上線即同步更新，一鍵複製直接套用。">
+  <meta property="og:title" content="60秒AI研究室 — 免費 AI 指令庫">
+  <meta property="og:description" content="免登入・隨影片上架同步更新，一鍵複製直接套用進 ChatGPT、Gemini 與 NotebookLM。">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#F6F5F1">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#prompts">跳至指令庫</a>
+
+  <div class="utility-strip">
+    <div class="container utility-inner">
+      <span class="utility-id">AI60LAB.TW // FREE PROMPT ARCHIVE</span>
+      <div class="utility-meta">
+        <span>每日 18:00 同步更新</span>
+        <span class="utility-sep" aria-hidden="true">/</span>
+        <span id="ep-range">隨片更新</span>
+      </div>
+    </div>
+  </div>
+
+  <header class="masthead" id="top">
+    <div class="container masthead-grid">
+      <div class="masthead-primary">
+        <p class="kicker"><span class="kicker-num">00</span> 免費 AI 指令庫</p>
+        <h1 id="channel-name" class="site-title">60秒AI研究室</h1>
+        <p id="channel-subtitle" class="site-subtitle">免登入・免費領取每集完整 AI 指令庫（隨影片同步更新）</p>
+        <p id="channel-tagline" class="site-tagline">每集 60 秒實戰示範，點一下直接複製進 ChatGPT、Gemini 或 NotebookLM，立刻上手。</p>
+      </div>
+
+      <aside class="masthead-aside" aria-label="快速導覽與訂閱">
+        <nav class="jump-nav" aria-label="頁面章節">
+          <a href="#prompts">
+            <span class="nav-idx">01</span>
+            <span class="nav-label">指令庫</span>
+            <span class="nav-arrow" aria-hidden="true">↓</span>
+          </a>
+          <a href="#tools">
+            <span class="nav-idx">02</span>
+            <span class="nav-label">免費工具清單</span>
+            <span class="nav-arrow" aria-hidden="true">↓</span>
+          </a>
+          <a href="#playlists">
+            <span class="nav-idx">03</span>
+            <span class="nav-label">主題播放清單</span>
+            <span class="nav-arrow" aria-hidden="true">↓</span>
+          </a>
+        </nav>
+        <a id="subscribe-link" class="btn-subscribe" href="https://www.youtube.com/@ai60labtw" target="_blank" rel="noopener noreferrer">
+          <span>訂閱 YouTube @ai60labtw</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </aside>
+    </div>
+  </header>
+
+  <section class="controls-bar" aria-label="篩選與搜尋指令">
+    <div class="container controls-inner">
+      <div class="tabs-track" id="category-tabs" role="tablist" aria-label="依主題分類篩選"></div>
+      <div class="search-row">
+        <div class="search-field">
+          <label for="search-input" class="search-prefix">搜尋</label>
+          <input
+            id="search-input"
+            type="search"
+            inputmode="search"
+            autocomplete="off"
+            spellcheck="false"
+            placeholder="集數、關鍵字、工具或指令內容…"
+            aria-label="搜尋指令"
+          >
+          <button type="button" id="search-clear" class="search-clear" aria-label="清除搜尋" hidden>×</button>
+        </div>
+        <p id="result-counter" class="result-counter" aria-live="polite">載入指令中…</p>
+      </div>
+    </div>
+  </section>
+
+  <main id="main-content">
+    <section id="prompts" class="section" aria-labelledby="prompts-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-main">
+            <span class="section-num">01</span>
+            <h2 id="prompts-heading" class="section-title">指令庫</h2>
+          </div>
+          <p id="schedule-note" class="section-desc">每集影片上架後自動同步公開該集指令，點擊「複製指令」即可完整複製原文。</p>
+        </div>
+
+        <ol id="episode-list" class="episode-list" aria-live="polite"></ol>
+
+        <div id="empty-state" class="empty-state" hidden>
+          <p id="empty-message" class="empty-message">找不到符合條件的指令。</p>
+          <button type="button" id="reset-filters" class="btn-outline">顯示全部指令</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="tools" class="section" aria-labelledby="tools-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-main">
+            <span class="section-num">02</span>
+            <h2 id="tools-heading" class="section-title">免費 AI 工具清單</h2>
+          </div>
+          <p class="section-desc">影片實測使用到的官方免費工具整理，點擊集數編號可快速跳回對應指令。</p>
+        </div>
+
+        <div class="tools-head" aria-hidden="true">
+          <span>工具 / 開發商</span>
+          <span>適用場景與免費額度</span>
+          <span>教學集數</span>
+          <span>官方連結</span>
+        </div>
+
+        <ul id="tools-list" class="tools-list"></ul>
+        <p id="tools-disclosure" class="tools-disclosure"></p>
+      </div>
+    </section>
+
+    <section id="playlists" class="section" aria-labelledby="playlists-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-main">
+            <span class="section-num">03</span>
+            <h2 id="playlists-heading" class="section-title">主題播放清單</h2>
+          </div>
+          <p class="section-desc">三大實戰主題分類，直接前往 YouTube 連續觀看 60 秒教學。</p>
+        </div>
+
+        <ul id="playlists-list" class="playlists-list"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-title-row">
+          <strong id="footer-channel">60秒AI研究室</strong>
+          <span id="footer-handle" class="footer-handle">@ai60labtw</span>
+        </div>
+        <p class="footer-note">
+          免登入・免費開放取用。<span id="footer-updated"></span>
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="#top">回到頂部 ↑</a>
+        <a id="footer-yt" href="https://www.youtube.com/@ai60labtw" target="_blank" rel="noopener noreferrer">YouTube 頻道 ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="./data/prompts-data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
