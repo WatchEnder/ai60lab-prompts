@@ -29,7 +29,8 @@
         "EP.04",
         "EP.05",
         "EP.07",
-        "EP.08"
+        "EP.08",
+        "EP.09"
       ],
       "url": "https://chatgpt.com/",
       "affiliate_url": null,
@@ -49,7 +50,8 @@
         "EP.05",
         "EP.06",
         "EP.07",
-        "EP.08"
+        "EP.08",
+        "EP.09"
       ],
       "url": "https://gemini.google.com/",
       "affiliate_url": null,
@@ -80,6 +82,20 @@
         "EP.04"
       ],
       "url": "https://www.canva.com/",
+      "affiliate_url": null,
+      "is_affiliate": false
+    },
+    {
+      "id": "google-sheets-excel",
+      "name": "Google Sheets / Excel",
+      "maker": "Google / Microsoft",
+      "category": "試算表公式自動化與除錯",
+      "free_tier": "Google Sheets 完全免費；Microsoft Excel 提供網頁免費版與 365 訂閱版",
+      "best_for": "搭配 EP.09 公式生成與除錯指令，快速套用含 IFERROR 的 XLOOKUP 與防錯公式",
+      "episodes": [
+        "EP.09"
+      ],
+      "url": "https://workspace.google.com/products/sheets/",
       "affiliate_url": null,
       "is_affiliate": false
     }
