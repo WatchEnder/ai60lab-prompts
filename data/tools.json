@@ -12,7 +12,8 @@
         "EP.01",
         "EP.05",
         "EP.10",
-        "EP.13"
+        "EP.13",
+        "EP.15"
       ],
       "url": "https://notebooklm.google.com/",
       "affiliate_url": null,
@@ -63,6 +64,34 @@
         "EP.12",
         "EP.13",
         "EP.14"
+      ],
+      "url": "https://gemini.google.com/",
+      "affiliate_url": null,
+      "is_affiliate": false
+    },
+    {
+      "id": "google-ai-studio",
+      "name": "Google AI Studio",
+      "maker": "Google",
+      "category": "超長上下文長文分析與模型實測",
+      "free_tier": "提供免費使用層級，可直接測試最新 Gemini 模型與超長上下文（額度依官方條款為準）",
+      "best_for": "一次丟入整份長企劃、逐字稿或截圖抓邏輯漏洞，適合深度核對與多份資料比對",
+      "episodes": [
+        "EP.15"
+      ],
+      "url": "https://aistudio.google.com/",
+      "affiliate_url": null,
+      "is_affiliate": false
+    },
+    {
+      "id": "gemini-gems",
+      "name": "Gemini Gems",
+      "maker": "Google",
+      "category": "固定指令專屬 AI 助手",
+      "free_tier": "於 Gemini 網頁版左側選單「Gems」啟用（免費開放項目依官方最新公告為準）",
+      "best_for": "將每天重複貼上的長指令（如週報改寫、寫信規範）存成專屬助手，之後丟重點一秒出稿",
+      "episodes": [
+        "EP.15"
       ],
       "url": "https://gemini.google.com/",
       "affiliate_url": null,
